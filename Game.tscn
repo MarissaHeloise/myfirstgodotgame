@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://hch2b67854bn"]
+
+[ext_resource type="Script" uid="uid://c6i0e63xthggc" path="res://Game.gd" id="1_game"]
+
+[node name="Game" type="Node2D" unique_id=137715425]
+script = ExtResource("1_game")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=689227360]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1107086288]
+
+[node name="Hud" type="Control" parent="CanvasLayer" unique_id=1888694627]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FpsLabel" type="Label" parent="CanvasLayer/Hud" unique_id=1920379669]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 420.0
+offset_bottom = 48.0
+text = "myfirstgame"
