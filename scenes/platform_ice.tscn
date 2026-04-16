@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bk8p35a6uc6js"]
+
+[ext_resource type="PackedScene" uid="uid://dgwgaqipads5o" path="res://scenes/platform_grass.tscn" id="1_e0wvy"]
+
+[node name="platform_ice" unique_id=1566126886 instance=ExtResource("1_e0wvy")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=752496069]
+region_rect = Rect2(16, 48, 32, 9)
