@@ -1,6 +1,8 @@
 extends Area2D
 
+@onready var game_manager = %GameManager
+@onready var animation_player = $AnimationPlayer
 
 func _on_body_entered(body: Node2D):
-	print("Coin collected +1") # Replace with function body.
-	queue_free()
+	game_manager.add_score(1)
+	animation_player.play("pick_up")

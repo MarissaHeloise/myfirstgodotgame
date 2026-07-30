@@ -166,7 +166,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_aug50")
 }],
-"loop": true,
+"loop": 1,
 "name": &"DEATH",
 "speed": 8.0
 }, {
@@ -183,7 +183,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qy1jj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"HIT",
 "speed": 5.0
 }, {
@@ -200,7 +200,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7ua8r")
 }],
-"loop": true,
+"loop": 1,
 "name": &"IDLE",
 "speed": 8.0
 }, {
@@ -208,7 +208,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_r7sob")
 }],
-"loop": true,
+"loop": 1,
 "name": &"JUMP",
 "speed": 5.0
 }, {
@@ -237,7 +237,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_bneo8")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ROLL",
 "speed": 8.0
 }, {
@@ -290,7 +290,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1fiys")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RUN",
 "speed": 10.0
 }]
@@ -309,7 +309,7 @@ position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_u8vuu")
 animation = &"IDLE"
 autoplay = "IDLE"
-frame_progress = 0.5856019
+frame_progress = 0.7093561
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=20030931]
 position = Vector2(0, -6)
